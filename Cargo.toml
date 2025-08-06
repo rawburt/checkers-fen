@@ -1,0 +1,9 @@
+[package]
+name = "checkers-fen"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+thiserror = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+logos = "0.15.0"
